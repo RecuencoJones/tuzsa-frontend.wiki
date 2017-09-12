@@ -1,4 +1,4 @@
-```
+```YAML
 swagger: '2.0'
 info:
   description: Application to check schedules for Avanza buses in Zaragoza
